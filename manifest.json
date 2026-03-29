@@ -1,0 +1,28 @@
+{
+  "name": "كشف اشتراكات المغتربين 2026",
+  "short_name": "الاشتراكات",
+  "description": "نظام إدارة اشتراكات المغتربين - حساب عمر محمد عمر البهل",
+  "start_url": "/subscriptions23/",
+  "scope": "/subscriptions23/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0f1e",
+  "theme_color": "#f5c842",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
